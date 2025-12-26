@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Travelgram • Perfil</title>
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#">
+        <span class="logo__icon" aria-hidden="true">
+          <!-- Ícone simples (rosa/laranja) -->
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path d="M12 21c4.97 0 9-4.03 9-9s-4.03-9-9-9-9 4.03-9 9 4.03 9 9 9Z" stroke="currentColor" stroke-width="2"/>
+            <path d="M7.5 12c3-3 6-3 9 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M9 9.5l.01 0" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <path d="M15 9.5l.01 0" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="logo__text">Travelgram</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <button class="iconBtn" type="button" aria-label="Buscar">
+          <!-- lupa -->
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z" stroke="currentColor" stroke-width="2"/>
+            <path d="M16.5 16.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+
+        <a class="nav__link" href="#">Explorar</a>
+        <a class="nav__link nav__link--active" href="#">Minhas viagens</a>
+
+        <img class="nav__avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80" alt="Foto do perfil" />
+      </nav>
+
+      <button class="menuBtn" id="menuBtn" type="button" aria-label="Abrir menu">
+        Menu
+      </button>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="container">
+    <!-- PROFILE -->
+    <section class="profile">
+      <img class="profile__avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&auto=format&fit=crop&q=80" alt="Foto da Isabela" />
+
+      <div class="profile__info">
+        <h1 class="profile__name">Isabela Torres</h1>
+        <p class="profile__bio">
+          Amante de viagens, cultura e gastronomia. 🌎🍴 <br/>
+          Aqui compartilho os histórias registradas em cada clique,
+          explorando cantinhos fascinantes do nosso planeta a partir da movimentada cidade de São Paulo. 📸✨
+        </p>
+      </div>
+
+      <div class="profile__stats">
+        <div class="stat">
+          <span class="stat__icon" aria-hidden="true">
+            <!-- pin -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M12 22s7-5.2 7-12a7 7 0 1 0-14 0c0 6.8 7 12 7 12Z" stroke="currentColor" stroke-width="2"/>
+              <path d="M12 13a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </span>
+          <span class="stat__text">São Paulo, Brazil</span>
+        </div>
+
+        <div class="stat">
+          <span class="stat__icon" aria-hidden="true">
+            <!-- globe -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M12 21c4.97 0 9-4.03 9-9s-4.03-9-9-9-9 4.03-9 9 4.03 9 9 9Z" stroke="currentColor" stroke-width="2"/>
+              <path d="M3 12h18" stroke="currentColor" stroke-width="2"/>
+              <path d="M12 3c2.2 2.4 3.4 5.6 3.4 9S14.2 18.6 12 21c-2.2-2.4-3.4-5.6-3.4-9S9.8 5.4 12 3Z" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </span>
+          <span class="stat__text"><strong>37</strong> países</span>
+        </div>
+
+        <div class="stat">
+          <span class="stat__icon" aria-hidden="true">
+            <!-- photo -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M4 7a2 2 0 0 1 2-2h3l1-1h4l1 1h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7Z" stroke="currentColor" stroke-width="2"/>
+              <path d="M8 14l2.2-2.2a1 1 0 0 1 1.4 0L14 14l2-2a1 1 0 0 1 1.4 0L20 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M10 10.5h.01" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="stat__text"><strong>240</strong> fotos</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- GRID -->
+    <section class="gallery" aria-label="Galeria de fotos">
+      <!-- 12 imagens (você pode trocar pelos seus links) -->
+      <img class="photo" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=900&auto=format&fit=crop&q=80" alt="Foto 1">
+      <img class="photo" src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=900&auto=format&fit=crop&q=80" alt="Foto 2">
+      <img class="photo" src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?w=900&auto=format&fit=crop&q=80" alt="Foto 3">
+      <img class="photo" src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?w=900&auto=format&fit=crop&q=80" alt="Foto 4">
+
+      <img class="photo" src="https://images.unsplash.com/photo-1526481280695-3c687fd643ed?w=900&auto=format&fit=crop&q=80" alt="Foto 5">
+      <img class="photo" src="https://images.unsplash.com/photo-1509817316-5b1b82b3f8c7?w=900&auto=format&fit=crop&q=80" alt="Foto 6">
+      <img class="photo" src="https://images.unsplash.com/photo-1444723121867-7a241cacace9?w=900&auto=format&fit=crop&q=80" alt="Foto 7">
+      <img class="photo" src="https://images.unsplash.com/photo-1526483360412-f4dbaf036963?w=900&auto=format&fit=crop&q=80" alt="Foto 8">
+
+      <img class="photo" src="https://images.unsplash.com/photo-1520975661595-6453be3f7070?w=900&auto=format&fit=crop&q=80" alt="Foto 9">
+      <img class="photo" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900&auto=format&fit=crop&q=80" alt="Foto 10">
+      <img class="photo" src="https://images.unsplash.com/photo-1522770179533-24471fcdba45?w=900&auto=format&fit=crop&q=80" alt="Foto 11">
+      <img class="photo" src="https://images.unsplash.com/photo-1526481280695-3c687fd643ed?w=900&auto=format&fit=crop&q=80" alt="Foto 12">
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <span class="footer__left">Travelgram © 2024</span>
+      <div class="footer__right">
+        <a href="#" class="footer__link">Termos de uso</a>
+        <a href="#" class="footer__link">Política de privacidade</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
